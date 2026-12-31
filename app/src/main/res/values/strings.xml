@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">نبهني</string>
+    <string name="app_tagline">ملاحظات بلا حدود وتذكيرات ذكية لا تُنسى</string>
+    <string name="auth_welcome_title">مرحباً بك في نبهني</string>
+    <string name="auth_welcome_subtitle">نظّم مهامك اليومية والأسبوعية والشهرية، لوّن كل ملاحظة كما تحب، واستقبل إشعارات مستمرة لا تُغلق إلا من داخل الملاحظة.</string>
+    <string name="auth_sign_in_google">المتابعة بحساب Google</string>
+    <string name="auth_privacy_note">تُحفظ جميع ملاحظاتك وتذكيراتك بأمان في حسابك الشخصي.</string>
+    <string name="auth_cancelled">تم إلغاء تسجيل الدخول. اضغط للمحاولة مرة أخرى.</string>
+    <string name="auth_error_generic">تعذر تسجيل الدخول الآن. يرجى التحقق من الاتصال والمحاولة مجدداً.</string>
+
+    <string name="nav_notes">ملاحظاتي</string>
+    <string name="nav_schedule">التذكيرات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="search_placeholder">ابحث في الملاحظات والمهام...</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_daily">يومي</string>
+    <string name="filter_weekly">أسبوعي</string>
+    <string name="filter_monthly">شهري</string>
+    <string name="filter_active">مع تذكير</string>
+
+    <string name="empty_notes_title">مساحتك هادئة وجاهزة</string>
+    <string name="empty_notes_subtitle">ابدأ بإضافة أول ملاحظة أو مهمة متكررة مع تذكير باليوم والساعة.</string>
+    <string name="empty_filter_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_filter_subtitle">جرّب تغيير الفلتر أو البحث بكلمات أخرى.</string>
+    <string name="empty_schedule_title">لا توجد تذكيرات مجدولة</string>
+    <string name="empty_schedule_subtitle">افتح أي ملاحظة وفعّل خيار التذكير لتحديد التاريخ والساعة.</string>
+
+    <string name="fab_new_note">ملاحظة جديدة</string>
+    <string name="note_untitled">ملاحظة بدون عنوان</string>
+    <string name="note_title_hint">عنوان الملاحظة أو المهمة...</string>
+    <string name="note_content_hint">اكتب ملاحظتك هنا بحرية تامة بلا حدود للأحرف...</string>
+    <string name="note_saved">تم الحفظ</string>
+    <string name="note_delete_confirm_title">حذف الملاحظة؟</string>
+    <string name="note_delete_confirm_body">سيتم حذف الملاحظة وإيقاف أي تذكير أو إشعار مرتبط بها نهائياً.</string>
+    <string name="note_delete">حذف</string>
+    <string name="note_cancel">إلغاء</string>
+    <string name="note_save">حفظ</string>
+    <string name="note_back">رجوع</string>
+    <string name="note_pin">تثبيت</string>
+    <string name="note_unpin">إلغاء التثبيت</string>
+
+    <string name="reminder_section_title">التذكير والموعد</string>
+    <string name="reminder_enable_label">تفعيل إشعار التذكير</string>
+    <string name="reminder_persistent_hint">سيظهر إشعار دائم لا يُحذف بالسحب ولا يُغلق إلا بدخولك لهذه الملاحظة وإيقاف التذكير منها.</string>
+    <string name="reminder_pick_date">التاريخ</string>
+    <string name="reminder_pick_time">الساعة</string>
+    <string name="reminder_recurrence_label">التكرار</string>
+    <string name="recurrence_none">مرة واحدة</string>
+    <string name="recurrence_daily">يومي</string>
+    <string name="recurrence_weekly">أسبوعي</string>
+    <string name="recurrence_monthly">شهري</string>
+    <string name="reminder_past_warning">هذا الموعد قد مضى — اختر وقتاً قادماً لجدولة التنبيه.</string>
+
+    <string name="alarm_active_banner_title">حان موعد هذا التذكير!</string>
+    <string name="alarm_active_banner_body">هذا الإشعار مثبت ولن يختفي إلا بإيقافه من هنا.</string>
+    <string name="alarm_stop_and_close">إيقاف التذكير وإغلاق الإشعار</string>
+    <string name="alarm_close_and_schedule_next">إغلاق الإشعار وجدولة الموعد القادم</string>
+    <string name="alarm_home_banner_single">لديك تذكير واحد يرن الآن</string>
+    <string name="alarm_home_banner_action">فتح الملاحظة وإيقاف التنبيه</string>
+
+    <string name="color_picker_title">اختر لون الملاحظة</string>
+    <string name="color_custom_button">لون مخصص</string>
+    <string name="color_hue">درجة اللون</string>
+    <string name="color_saturation">التشبع</string>
+    <string name="color_brightness">السطوع</string>
+    <string name="color_apply">تطبيق اللون</string>
+
+    <string name="notification_channel_name">تذكيرات الملاحظات المستمرة</string>
+    <string name="notification_channel_desc">إشعارات عالية الأولوية لا تُحذف إلا من داخل الملاحظة المعنية</string>
+    <string name="notification_body_fallback">اضغط لفتح الملاحظة وإيقاف التذكير</string>
+    <string name="notification_persistent_tag">لا يُغلق إلا من داخل الملاحظة</string>
+
+    <string name="settings_title">الإعدادات والتنبيهات</string>
+    <string name="settings_permissions_title">حالة الإشعارات والمنبهات</string>
+    <string name="settings_notif_perm_title">إذن الإشعارات</string>
+    <string name="settings_exact_alarm_title">المنبهات الدقيقة</string>
+    <string name="settings_granted">مفعّل</string>
+    <string name="settings_not_granted">غير مفعّل</string>
+    <string name="settings_grant">تفعيل</string>
+    <string name="settings_open_system">إعدادات النظام</string>
+    <string name="settings_account_title">الحساب والمزامنة</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="settings_stats_title">ملخص مهامك</string>
+    <string name="settings_stat_total">إجمالي الملاحظات</string>
+    <string name="settings_stat_scheduled">تذكيرات مجدولة</string>
+    <string name="settings_stat_ringing">إشعارات نشطة</string>
+    <string name="settings_how_it_works_title">كيف تعمل الإشعارات المستمرة؟</string>
+    <string name="settings_how_it_works_body">عند وصول تاريخ وساعة التذكير، يظهر إشعار مثبت في شريط الإشعارات لا يمكن مسحه بالسحب. لإغلاقه، اضغط على الإشعار ليدخلك مباشرة إلى الملاحظة المعنية ثم اضغط زر إيقاف التذكير وإغلاق الإشعار.</string>
+    <string name="permission_banner_title">فعّل الإشعارات لتصلك التذكيرات في وقتها</string>
+    <string name="permission_banner_action">السماح الآن</string>
+
+    <string name="cd_search">بحث</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_color_picker">تغيير لون الملاحظة</string>
+    <string name="cd_pin_note">تثبيت الملاحظة</string>
+    <string name="cd_delete_note">حذف الملاحظة</string>
+    <string name="cd_reminder_active">تذكير مفعّل</string>
+    <string name="cd_app_illustration">توضيح ملاحظات ملونة وتذكيرات</string>
+</resources>

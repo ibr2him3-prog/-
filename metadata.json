@@ -1,0 +1,6 @@
+{
+  "name": "نبهني",
+  "description": "تطبيق لتنظيم المهام والملاحظات اليومية والأسبوعية والشهرية بألوان مخصصة وتنبيهات مستمرة لا تُغلق إلا من داخل الملاحظة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

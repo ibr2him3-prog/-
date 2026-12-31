@@ -1,0 +1,84 @@
+{
+  "entities": {
+    "Note": {
+      "title": "Note",
+      "description": "A user-authored unlimited-length note with custom color, optional task recurrence, and persistent alarm reminder settings.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "UID of the authenticated owner."
+        },
+        "title": {
+          "type": "string",
+          "description": "Optional note title (0 to 200 characters)."
+        },
+        "content": {
+          "type": "string",
+          "description": "Note body content with generous length supporting long notes."
+        },
+        "colorHex": {
+          "type": "string",
+          "description": "6-digit hex color code (#RRGGBB) chosen by the user for the note card and editor."
+        },
+        "recurrence": {
+          "type": "string",
+          "enum": ["NONE", "DAILY", "WEEKLY", "MONTHLY"],
+          "description": "Task repetition cadence."
+        },
+        "reminderEnabled": {
+          "type": "boolean",
+          "description": "Whether the reminder alarm is currently enabled."
+        },
+        "reminderAtMillis": {
+          "type": "integer",
+          "description": "Next scheduled reminder timestamp in epoch milliseconds, or 0 when unset."
+        },
+        "alarmTriggered": {
+          "type": "boolean",
+          "description": "Whether the persistent notification is currently active and awaiting dismissal from inside the note."
+        },
+        "pinned": {
+          "type": "boolean",
+          "description": "Whether the note is pinned to the top of the list."
+        },
+        "notificationId": {
+          "type": "integer",
+          "description": "Stable positive notification ID used by NotificationManager."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last modification timestamp written with FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "content",
+        "colorHex",
+        "recurrence",
+        "reminderEnabled",
+        "reminderAtMillis",
+        "alarmTriggered",
+        "pinned",
+        "notificationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/notes/{noteId}": {
+      "schema": {
+        "$ref": "#/entities/Note"
+      },
+      "description": "User-isolated subcollection storing all notes and scheduled reminders for a specific Google-authenticated user."
+    }
+  }
+}
